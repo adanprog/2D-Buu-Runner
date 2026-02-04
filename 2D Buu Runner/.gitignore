@@ -1,0 +1,72 @@
+# Directorios de Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uild[s]/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Archivos generados por Unity
+*.csproj
+*.sln
+*.pidb
+*.booproj
+
+# Directorios de construcción
+DLL/
+bin/
+.mdb
+.VC.db
+
+# Visual Studio cache directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider IDE
+.idea/
+.idea_modules/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# JetBrains Rider
+.Rider/
+
+# Archivos del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos de log
+*.log
+*.stack
+
+# Archivos de crash
+crash.dmp
+crashes/
+
+# Steam
+steamapps/
+
+# Otros archivos temporales
+*.bak
+*.tmp
+*.swp
+*.orig
+
+# Directorios de paquetes descargados
+[Ll]ibrary/PackageCache/
+[Ll]ibrary/ScriptAssemblies/
+
+# Directorios específicos de compilación
+2DBuuRunner1.1/
